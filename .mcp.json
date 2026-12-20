@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "contact-me": {
+      "type": "http",
+      "url": "https://contactme.co/api/mcp/onboarding"
+    }
+  }
+}

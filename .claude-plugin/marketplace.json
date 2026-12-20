@@ -1,0 +1,12 @@
+{
+  "name": "contact-me",
+  "description": "Create a contact page and check a handle with Contact Me.",
+  "owner": { "name": "Contact Me" },
+  "plugins": [
+    {
+      "name": "contact-me",
+      "source": "./",
+      "description": "Preview a contact page and check a handle without signing in. Contact Me receives your chosen public details and returns a link anyone with it can open."
+    }
+  ]
+}

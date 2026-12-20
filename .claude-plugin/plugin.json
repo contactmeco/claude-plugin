@@ -1,0 +1,12 @@
+{
+  "name": "contact-me",
+  "displayName": "Contact Me",
+  "version": "1.0.0",
+  "description": "Check a handle and preview a personal contact page or digital business card in Claude without signing in. Contact Me receives the public details you choose and returns a draft link. Anyone with the link can see the draft. Only you can approve publication on Contact Me.",
+  "author": { "name": "Contact Me", "url": "https://contactme.co" },
+  "homepage": "https://contactme.co/new",
+  "privacyPolicyUrl": "https://contactme.co/privacy",
+  "repository": "https://github.com/contactmeco/claude-plugin",
+  "license": "MIT",
+  "keywords": ["contact-page", "digital-business-card", "profile", "networking"]
+}
