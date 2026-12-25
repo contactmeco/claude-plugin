@@ -22,6 +22,6 @@ Opening a link stores the draft for up to 48 hours. Reopening the original link 
 
 You sign in on Contact Me to claim a handle and approve publication. This plugin cannot access an account, inbox or Notes, edit a live page, send messages, publish or take payments.
 
-[Try a sample card](https://contactme.co/new/preview) · [Get help](https://contactme.co/new#help) · [Privacy](https://contactme.co/privacy) · [Terms](https://contactme.co/terms)
+[Try a sample card](https://contactme.co/new/preview) · [Get help](https://contactme.co/docs/claude) · [Privacy](https://contactme.co/privacy) · [Terms](https://contactme.co/terms)
 
 The MIT licence covers this plugin bundle only. The Contact Me service and brand are separate.
